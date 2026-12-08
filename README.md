@@ -46,7 +46,7 @@ Note: image patches used for training and generated images are 8 bits images.
 
 ### Examples of generated images
 
-Test datasets are available on [ZENODO GenCP page](https://zenodo.org/records/15044428).
+Test datasets are available on [ZENODO GenCP page](https://zenodo.org/records/20607858).
 
 Below are some examples of HR generated images along with the corresponding reference S2 patches and OSM rasters.
 
@@ -78,7 +78,7 @@ Demonstration data is available for [HR](GenCP_HR_demo/data); the VHR test datas
 
 ## Data
 
-For HR images, we provide a training dataset of image pairs (S2 patches and corresponding OSM rasters), available in [Zenodo](https://zenodo.org/records/15044428).
+For HR images, we provide a training dataset of image pairs (S2 patches and corresponding OSM rasters), available in [Zenodo](https://zenodo.org/records/20607858).
 
 To generate your own OSM rasters, follow the [VHR](GenCP_data_preparation/VHR/README.md) and [HR](GenCP_data_preparation/HR/README.md) guidelines for data preparation.
 
